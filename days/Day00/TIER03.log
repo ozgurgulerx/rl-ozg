@@ -1,0 +1,52 @@
+## Day 01 – Tier 3 Log (Stretch)
+
+
+## Goal (1 sentence)
+
+- Build a toy sequence generator trained by policy gradients + a programmable grader, then observe how a KL penalty changes stability vs improvement.
+
+## Task / grader
+
+- Sequence format (length, vocab):
+- Grader definition (rule-based):
+- What “reward hacking” might look like:
+
+## KL setup
+
+- Reference policy:
+  - Frozen initial logits/distribution
+- KL metric used:
+- KL coefficient(s) swept:
+  - 
+
+## Commands run
+
+- Low KL run:
+  - 
+- High KL run:
+  - 
+
+## What you logged (must have)
+
+- reward over time
+- entropy over time
+- length histogram over time
+- KL-to-ref over time
+
+## Results (fill numbers)
+
+- Best reward (low KL):
+- Best reward (high KL):
+- Final KL (low vs high):
+- Entropy behavior (did it collapse?):
+- Length behavior (did it inflate?):
+
+## Interpretation (the RLFT muscle)
+
+- What failure mode did you observe first?
+  - collapse / stagnation / reward hack / length inflation
+- Which knob fixed it best?
+  - KL coeff / LR / reward shaping
+- If this were a real LLM RLFT run, what would you change tomorrow?
+  - 
+

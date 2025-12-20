@@ -1,0 +1,72 @@
+## Day 01 — Tier 1 Log (Must Do)
+
+## Goal (1 sentence)
+
+- Ship a verifiable-task RLFT setup on Azure AI Foundry: `rft_train.jsonl` + `rft_valid.jsonl` + a Python grader + (if access allows) an RFT job run you can debug from reward curves.
+
+## Setup (Foundry)
+
+- Project / Hub:
+- Region:
+- Model chosen for RFT:
+- Training tier (Standard / Global / Developer preview):
+- Cost guardrails set (budget + alerts):
+
+## Artifacts created (paths)
+
+- `days/Day01/rft_train.jsonl`:
+- `days/Day01/rft_valid.jsonl`:
+- `days/Day01/graders/python_grader.py`:
+- (Optional) `days/Day01/response_format.json` (JSON schema):
+- (Optional) `days/Day01/notes/` screenshots/exports:
+
+## Dataset checks (what Foundry validated)
+
+- [ ] JSONL
+- [ ] UTF-8 with BOM
+- [ ] `messages` array
+- [ ] last message is `user`
+- [ ] validation set provided
+- [ ] extra fields used for grading (`item.*`)
+
+## RFT job launch (record exactly)
+
+- Job name:
+- Job id:
+- Base model version:
+- Hyperparams:
+  - `eval_interval`:
+  - `eval_samples`:
+  - `compute_multiplier`:
+  - `reasoning_effort`:
+- Graders used:
+  - Python grader: Y/N
+  - Any others:
+
+## Metrics snapshot (copy from UI/export)
+
+- `train_reward_mean` trend:
+- `valid_reward_mean` trend:
+- `train_reasoning_tokens_mean` trend:
+- `valid_reasoning_tokens_mean` trend:
+
+## First failure mode observed (pick one and write evidence)
+
+- [ ] reward hacking (train ↑, valid flat/↓)
+- [ ] format drift / parsing brittleness
+- [ ] length/verbosity bias
+- [ ] instability (reward/metrics oscillation)
+
+Evidence (what did you see?):
+
+## Fix applied (must have at least one)
+
+- Change made (grader / schema / data / hyperparam):
+- Why (hypothesis):
+- Result (metric shift):
+
+## RLFT translation (2 bullets, no fluff)
+
+- What did the grader incentivize that you didn’t intend?
+- What did you change to make it harder to game?
+

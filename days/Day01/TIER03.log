@@ -1,0 +1,51 @@
+## Day 01 — Tier 3 Log (Stretch)
+
+## Goal (1 sentence)
+
+- Bridge RLFT -> DPO: generate preference pairs using the same grader logic, run a DPO job, and produce a 3-way comparison (base vs RFT vs DPO) with cost + failure-mode notes.
+
+## DPO dataset generation
+
+- Sampling source (base model/version):
+- K samples per prompt:
+- Local scoring used (same as Python grader?): Y/N
+- Pair selection rule (best vs worst):
+
+Artifacts:
+
+- `days/Day01/dpo_train.jsonl`:
+- `days/Day01/dpo_valid.jsonl`:
+
+## DPO job launch
+
+- Model:
+- Beta:
+- Job id:
+
+## Eval harness (minimum viable)
+
+- Eval set size:
+- Metrics:
+  - pass-rate (verifiable):
+  - format compliance:
+  - length:
+- Qual examples captured (paths):
+
+## 3-way comparison summary
+
+| Model | pass-rate | avg length | notable failure | cost estimate |
+| --- | --- | --- | --- | --- |
+| Base |  |  |  |  |
+| RFT |  |  |  |  |
+| DPO |  |  |  |  |
+
+## Blog draft (link + 5 bullets)
+
+- Draft path:
+- 5 bullets of non-obvious lessons:
+  1.
+  2.
+  3.
+  4.
+  5.
+

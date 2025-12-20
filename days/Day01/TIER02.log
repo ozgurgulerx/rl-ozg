@@ -1,0 +1,45 @@
+## Day 01 — Tier 2 Log (Deepen)
+
+## Goal (1 sentence)
+
+- Exercise the full grader taxonomy (string/text-similarity/model/multigrader) and validate at least one ablation: python-only vs multigrader vs model-grader-only.
+
+## Graders added (record configs + rationale)
+
+- `string_check`:
+  - what constraint:
+- `text_similarity`:
+  - metric:
+  - target:
+- `score_model`:
+  - grading model:
+  - rubric prompt:
+- `multigrader`:
+  - expression:
+  - weighting:
+
+## Ablation(s) run
+
+- A: Python-only
+- B: Python + model grader (multigrader)
+- C: Model-grader-only (if attempted)
+
+## Results (table)
+
+| Variant | train_reward_mean | valid_reward_mean | valid pass-rate (your calc) | cost notes | failure mode |
+| --- | --- | --- | --- | --- | --- |
+| A |  |  |  |  |  |
+| B |  |  |  |  |  |
+| C |  |  |  |  |  |
+
+## Debugging notes (what broke first?)
+
+- Parsing brittleness:
+- Reward hacking pattern:
+- Any drift in reasoning tokens:
+- What anti-cheat check you added:
+
+## Next hypothesis
+
+- If you had one more hour, what single change would most likely improve valid reward?
+

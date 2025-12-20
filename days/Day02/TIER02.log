@@ -1,0 +1,5 @@
+## Day 02 – Tier 2 Log (Deepen)
+
+- Notes:
+  - Use this file for KL coefficient sweeps, ablations (e.g. without KL, without entropy bonus), and qualitative inspection of sample “texts” from the toy policy.
+
