@@ -6,6 +6,20 @@ This note supports `days/Day01/README.md` (Azure AI Foundry RLFT lab) with the b
 
 Long-form companion: `planning/rlft_longform_notes.md`.
 
+<details>
+<summary><strong>Quick navigation</strong></summary>
+
+- [RLFT in one sentence](#1-rlft-in-one-sentence)
+- [How RLFT works](#2-how-rlft-works-end-to-end)
+- [RLFT vs SFT vs RLHF](#3-rlft-vs-supervised-fine-tuning-sft-vs-rlhf-relationship)
+- [Best-fit use cases](#4-best-fit-use-cases-where-rlft-is-highest-leverage)
+- [Practical considerations](#5-practical-considerations-what-breaks-rlft-in-the-real-world)
+- [Platform landscape](#6-platform-landscape-where-rlft-shows-up)
+- [Getting started checklist](#7-getting-started-checklist-operator-version)
+- [How this repo uses it](#8-how-this-repo-uses-this-note)
+- [References](#references)
+</details>
+
 ---
 
 ## 1) RLFT in one sentence

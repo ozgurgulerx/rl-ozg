@@ -4,6 +4,16 @@ This is the minimum mental model you should be able to explain while looking at 
 
 Companion: deeper concepts and use-case map in `planning/rlft_concepts.md`.
 
+<details>
+<summary><strong>Quick navigation</strong></summary>
+
+- [RLFT in one sentence](#rlft-in-one-sentence)
+- [Why verifiable tasks](#why-verifiable-tasks-are-the-sweet-spot)
+- [The three contracts](#the-three-contracts-what-makes-rlft-operational)
+- [The two curves](#the-two-curves-you-read-first)
+- [Ops + cost](#ops--cost-are-part-of-the-algorithm)
+</details>
+
 ## RLFT in one sentence
 
 RLFT/RFT optimizes a policy to produce outputs that score higher under your **grader-defined reward**: the platform samples candidate answers, grades them, and updates the model to increase the probability of high-reward outputs. ([Microsoft Learn][1])
@@ -45,9 +55,10 @@ From Foundry metrics: ([Microsoft Learn][1])
 
 Fast triage:
 
-- train↑, valid↓/flat → reward hacking or valid OOD → tighten grader + align valid distribution
-- reasoning tokens↑, reward flat → you’re paying for thinking without signal → fix reward or task
-- reward oscillation → unstable updates or inconsistent grading → simplify reward / increase eval samples
+> [!TIP]
+> - train↑, valid↓/flat → reward hacking or valid OOD → tighten grader + align valid distribution
+> - reasoning tokens↑, reward flat → you’re paying for thinking without signal → fix reward or task
+> - reward oscillation → unstable updates or inconsistent grading → simplify reward / increase eval samples
 
 ## Ops + cost are part of the algorithm
 

@@ -5,6 +5,17 @@ This is a cleaned, repo-friendly version of a long-form RLFT overview. Use it as
 - RLFT summary + checklist: `planning/rlft_concepts.md`
 - Azure AI Foundry RLFT lab: `days/Day01/README.md`
 
+<details>
+<summary><strong>Quick navigation</strong></summary>
+
+- [What is RLFT?](#what-is-rlft)
+- [How RLFT works](#how-rlft-works-in-practice)
+- [RLFT vs SFT (and RLHF)](#rlft-vs-sft-and-how-rlhf-fits)
+- [Best-fit use cases](#best-fit-use-cases-for-rlft)
+- [Practical considerations](#practical-considerations-and-failure-modes)
+- [Platforms and resources](#rlft-platforms-and-resources)
+</details>
+
 ---
 
 ## What is RLFT?
@@ -193,4 +204,3 @@ Broader landscape (useful context):
 - AWS Bedrock RLFT (model-as-judge or custom reward functions)
 - Open-source RLHF/RLVR tooling (TRL, Open-Instruct-style codebases)
 - Emerging multimodal RLFT (vision-language variants)
-

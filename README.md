@@ -11,6 +11,20 @@
 
 > Learning log and experiments around reinforcement learning for LLMs, world models, and multimodal agents.
 
+<details>
+<summary><strong>Quick navigation</strong></summary>
+
+- [Repo map](#repo-map)
+- [Focus areas](#focus-areas)
+- [Learning path](#learning-path-suggested)
+- [Visuals](#visuals)
+- [Notes on structure](#notes-on-structure)
+- [How to use this repo](#how-to-use-this-repo)
+- [Reading notes](#reading-notes)
+- [Curriculum](#curriculum)
+- [Badge setup](#badge-setup)
+</details>
+
 ## Repo map
 
 ```

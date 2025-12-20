@@ -2,6 +2,17 @@
 
 Source: `/Users/ozgurguler/Downloads/The_RLHF_Book_v1_MEAP.pdf`
 
+<details>
+<summary><strong>Quick navigation</strong></summary>
+
+- [High-level takeaways](#high-level-takeaways)
+- [Canonical RLHF pipeline](#canonical-rlhf-pipeline)
+- [Post-training taxonomy](#post-training-taxonomy-book-framing)
+- [Key chapters and themes](#key-chapters-and-themes)
+- [Practical checklist](#practical-checklist-for-your-repo-experiments)
+- [Suggested artifacts](#suggested-artifacts-to-add-here)
+</details>
+
 ## High-level takeaways
 
 - RLHF is primarily a **post-training** technique that aligns model behavior to human preferences and style, not just next-token accuracy.
@@ -82,4 +93,3 @@ RFT      -> reinforcement finetuning for verifiable tasks
 - Reward model training notebook.
 - RL training config with safety and KL targets.
 - Evaluation suite for style, safety, and factuality.
-

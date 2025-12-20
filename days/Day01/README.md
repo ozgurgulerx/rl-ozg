@@ -4,6 +4,19 @@ Day 01 is designed to make you operational on **Azure AI Foundry Reinforcement F
 
 If you ship the artifacts and pass the criteria below, you can credibly run RLFT in real projects.
 
+<details>
+<summary><strong>Quick navigation</strong></summary>
+
+- [The real-world lab](#the-real-world-lab-what-youre-building)
+- [Outputs to ship](#outputs-to-ship-commit-these)
+- [Pass/fail](#passfail-no-excuses)
+- [What you must learn](#what-you-must-learn-rlft-scope-only)
+- [One-day schedule](#one-day-schedule-gradual-operational)
+- [Ready-made Python scripts](#ready-made-python-scripts-already-in-repo-also-shown-here)
+- [Highest-signal references](#highest-signal-references-rlft-only)
+- [Next](#next)
+</details>
+
 ---
 
 ## The real-world lab (what you’re building)
@@ -45,10 +58,10 @@ days/Day01/
 
 Foundry evidence to capture (screenshots or exported CSVs in `days/Day01/eval/`):
 
-- RLFT job id + model version + region/tier
-- reward curves (train/valid)
-- reasoning-token curves (train/valid)
-- at least one auto-eval snapshot created during training ([Microsoft Learn][1])
+- [ ] RLFT job id + model version + region/tier
+- [ ] reward curves (train/valid)
+- [ ] reasoning-token curves (train/valid)
+- [ ] at least one auto-eval snapshot created during training ([Microsoft Learn][1])
 
 ---
 
@@ -56,17 +69,17 @@ Foundry evidence to capture (screenshots or exported CSVs in `days/Day01/eval/`)
 
 You **pass Day 01** only if all are true:
 
-- Foundry accepts `data/rft_train.jsonl` and `data/rft_valid.jsonl` (validator passes).
-- Your `graders/python_grader.py` returns a scalar reward and has **>= 3 explicit anti-cheat checks**.
-- You launched an RLFT job **or** documented the blocker precisely (model/region access), including the attempted region/tier and what you tried next. ([Microsoft Learn][1])
-- You captured the key curves: `train_reward_mean`, `valid_reward_mean`, `train_reasoning_tokens_mean`, `valid_reasoning_tokens_mean`. ([Microsoft Learn][1])
-- You wrote a 10–20 line postmortem in `TIER01.log` stating: failure mode → fix → evidence.
+- [ ] Foundry accepts `data/rft_train.jsonl` and `data/rft_valid.jsonl` (validator passes).
+- [ ] Your `graders/python_grader.py` returns a scalar reward and has **>= 3 explicit anti-cheat checks**.
+- [ ] You launched an RLFT job **or** documented the blocker precisely (model/region access), including the attempted region/tier and what you tried next. ([Microsoft Learn][1])
+- [ ] You captured the key curves: `train_reward_mean`, `valid_reward_mean`, `train_reasoning_tokens_mean`, `valid_reasoning_tokens_mean`. ([Microsoft Learn][1])
+- [ ] You wrote a 10–20 line postmortem in `TIER01.log` stating: failure mode → fix → evidence.
 
 You **fail Day 01** if any are true:
 
-- No validation set (RLFT requires it). ([Microsoft Learn][1])
-- Your outputs aren’t strictly structured (you “parse whatever”) and your grader can be hacked by formatting/verbosity.
-- You can’t explain the mapping: JSONL fields → `item.*` → templating → grader inputs. ([Microsoft Learn][1])
+- [ ] No validation set (RLFT requires it). ([Microsoft Learn][1])
+- [ ] Your outputs aren’t strictly structured (you “parse whatever”) and your grader can be hacked by formatting/verbosity.
+- [ ] You can’t explain the mapping: JSONL fields → `item.*` → templating → grader inputs. ([Microsoft Learn][1])
 
 ---
 

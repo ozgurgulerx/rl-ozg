@@ -4,6 +4,18 @@ Day 02 is about **Direct Preference Optimization (DPO)** in Azure AI Foundry: da
 
 This day intentionally builds on Day 01’s *same task* (support ticket routing) so you can compare **RLFT vs DPO** later — but today you only ship DPO artifacts.
 
+<details>
+<summary><strong>Quick navigation</strong></summary>
+
+- [What you ship](#what-you-ship-commit-these)
+- [Pass/fail](#passfail)
+- [Core concepts](#core-concepts-dpo-only)
+- [Dataset contract](#dataset-contract-what-foundry-validates)
+- [One-day schedule](#one-day-schedule)
+- [Ready-made Python scripts](#ready-made-python-scripts-already-in-repo-also-shown-here)
+- [References](#references-dpo-only)
+</details>
+
 ---
 
 ## What you ship (commit these)
@@ -24,9 +36,9 @@ days/Day02/
 
 Evidence to capture (screenshots/exports under `days/Day02/eval/`):
 
-- DPO job id + model version + region/tier
-- training curves/metrics exposed by Foundry for the run
-- (optional) checkpoint list + which checkpoint you would deploy
+- [ ] DPO job id + model version + region/tier
+- [ ] training curves/metrics exposed by Foundry for the run
+- [ ] (optional) checkpoint list + which checkpoint you would deploy
 
 ---
 
@@ -34,14 +46,14 @@ Evidence to capture (screenshots/exports under `days/Day02/eval/`):
 
 You **pass Day 02** only if all are true:
 
-- Foundry accepts `data/dpo_train.jsonl` and `data/dpo_valid.jsonl` (validator passes).
-- You launched a DPO job **or** documented the blocker precisely (model/region access), including region/tier and attempted model versions. ([Microsoft Learn][1])
-- You can explain `beta` in one sentence and justify your chosen value. ([Microsoft Learn][1])
+- [ ] Foundry accepts `data/dpo_train.jsonl` and `data/dpo_valid.jsonl` (validator passes).
+- [ ] You launched a DPO job **or** documented the blocker precisely (model/region access), including region/tier and attempted model versions. ([Microsoft Learn][1])
+- [ ] You can explain `beta` in one sentence and justify your chosen value. ([Microsoft Learn][1])
 
 You **fail Day 02** if any are true:
 
-- Your dataset violates the contract (not exactly two outputs, wrong roles, missing assistant message). ([Microsoft Learn][1])
-- You can’t reproduce dataset generation from a script.
+- [ ] Your dataset violates the contract (not exactly two outputs, wrong roles, missing assistant message). ([Microsoft Learn][1])
+- [ ] You can’t reproduce dataset generation from a script.
 
 ---
 
@@ -267,4 +279,3 @@ if __name__ == "__main__":
 [1]: https://learn.microsoft.com/en-us/azure/ai-foundry/openai/how-to/fine-tuning-direct-preference-optimization?view=foundry-classic "Direct preference optimization - Azure OpenAI | Microsoft Learn"
 [2]: https://learn.microsoft.com/en-us/azure/ai-foundry/openai/how-to/fine-tuning?view=foundry-classic "Customize a model with Microsoft Foundry fine-tuning - Azure OpenAI | Microsoft Learn"
 [3]: https://learn.microsoft.com/en-us/azure/ai-foundry/openai/how-to/fine-tuning-cost-management?view=foundry-classic "Fine-tuning cost management - Azure OpenAI | Microsoft Learn"
-

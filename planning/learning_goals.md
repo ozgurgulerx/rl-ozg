@@ -2,6 +2,19 @@
 
 This file is the contract: what must be true (artifacts + skills) for the 120-day plan to count.
 
+<details>
+<summary><strong>Quick navigation</strong></summary>
+
+- [North Star](#1-north-star-what-top-1-means)
+- [Portfolio deliverables](#2-portfolio-deliverables-public-quality)
+- [Output cadence](#3-output-cadence-shipping-discipline)
+- [Skill matrix](#4-skill-matrix-levels-0-5)
+- [Weekly scoreboard](#5-weekly-scoreboard-copypaste)
+- [Phase gates](#6-phase-gates-hard-exit-criteria)
+- [Required diagnostics](#7-required-diagnostics-must-appear-repeatedly)
+- [Capstone tests](#8-capstone-acceptance-tests)
+</details>
+
 ```mermaid
 flowchart LR
   L[Learn] --> B[Build]
