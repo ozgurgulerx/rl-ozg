@@ -16,7 +16,6 @@
 ```
 rl-ozg/
 ├─ days/
-│  ├─ Day00/
 │  ├─ Day01/
 │  └─ Day02/
 ├─ planning/
@@ -98,6 +97,8 @@ flowchart TB
 ## Reading notes
 
 - RLHF Book (MEAP v1): `planning/rlhf_book_notes.md`
+- RLFT / RFT overview: `planning/rlft_concepts.md`
+- RLFT / RFT long-form notes: `planning/rlft_longform_notes.md`
 
 ## Curriculum
 

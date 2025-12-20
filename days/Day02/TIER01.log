@@ -1,5 +1,47 @@
-## Day 02 – Tier 1 Log (Must Do)
+## Day 02 — Tier 1 Log (Must Do)
 
-- Notes:
-  - Use this file to record how you implemented the KL-regularized toy objective, runs performed, metrics logged, and any stability issues.
+## Goal (1 sentence)
+
+- Generate a validator-clean DPO dataset and launch a DPO job in Azure AI Foundry with a justified `beta`.
+
+## Setup (Foundry)
+
+- Project / Hub:
+- Region:
+- Training tier:
+- DPO model selected (exact version string):
+- DPO model selectable in this region/tier? (Y/N):
+- Cost guardrails set (budget + alerts): (Y/N)
+
+## Artifacts created (repo paths)
+
+- `days/Day02/data/dpo_train.jsonl`:
+- `days/Day02/data/dpo_valid.jsonl`:
+- `days/Day02/eval/validate_dpo_jsonl.py`:
+- Evidence exports saved under `days/Day02/eval/`:
+
+## Dataset contract checks (validator mindset)
+
+- [ ] each row has `input`, `preferred_output`, `non_preferred_output`
+- [ ] exactly two outputs (preferred vs non-preferred)
+- [ ] outputs roles only in `(assistant, tool)` and include at least one assistant message
+- [ ] no weird formatting that breaks JSONL (BOM, encoding)
+
+## DPO job launch (record exactly)
+
+- Job name:
+- Job id:
+- Base model version:
+- `beta`:
+- Why this beta (1 sentence):
+
+## Results snapshot (copy from UI/export)
+
+- Any visible curves/metrics:
+- Any warnings/events:
+
+## Debrief (5–10 lines)
+
+- What your preference pairs are actually teaching:
+- One failure mode you expect from this dataset:
 

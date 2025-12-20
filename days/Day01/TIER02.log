@@ -2,44 +2,51 @@
 
 ## Goal (1 sentence)
 
-- Exercise the full grader taxonomy (string/text-similarity/model/multigrader) and validate at least one ablation: python-only vs multigrader vs model-grader-only.
+- Exercise the full RLFT grader taxonomy and run one controlled ablation to learn how reward composition changes curves, cost, and hackability.
 
 ## Graders added (record configs + rationale)
 
 - `string_check`:
-  - what constraint:
+  - constraint:
 - `text_similarity`:
   - metric:
   - target:
 - `score_model`:
   - grading model:
-  - rubric prompt:
+  - rubric prompt (paste):
 - `multigrader`:
   - expression:
-  - weighting:
+  - correctness gating used? (Y/N)
+
+## Grader coverage checklist (hit all by end of Tier 2)
+
+- [ ] `python`
+- [ ] `string_check`
+- [ ] `text_similarity`
+- [ ] `score_model`
+- [ ] `multigrader`
 
 ## Ablation(s) run
 
-- A: Python-only
-- B: Python + model grader (multigrader)
-- C: Model-grader-only (if attempted)
+- A: Python-only (deterministic)
+- B: Python + model grader (multigrader, correctness-gated)
+- C: Model-grader-only (optional; expect higher hack risk)
 
-## Results (table)
+## Results (fill numbers)
 
-| Variant | train_reward_mean | valid_reward_mean | valid pass-rate (your calc) | cost notes | failure mode |
-| --- | --- | --- | --- | --- | --- |
-| A |  |  |  |  |  |
-| B |  |  |  |  |  |
-| C |  |  |  |  |  |
+| Variant | train_reward_mean | valid_reward_mean | valid schema pass-rate | valid label accuracy | cost notes | failure mode |
+| --- | --- | --- | --- | --- | --- | --- |
+| A |  |  |  |  |  |  |
+| B |  |  |  |  |  |  |
+| C |  |  |  |  |  |  |
 
-## Debugging notes (what broke first?)
+## Debugging notes
 
-- Parsing brittleness:
-- Reward hacking pattern:
-- Any drift in reasoning tokens:
-- What anti-cheat check you added:
+- What broke first?
+- Did adding a model grader shift reasoning tokens or output length?
+- Did any exploit appear (verbosity, keyword stuffing, formatting hacks)?
 
-## Next hypothesis
+## Next hypothesis (one line)
 
-- If you had one more hour, what single change would most likely improve valid reward?
+- If you had one more hour, what single change would most likely improve valid reward without increasing hack surface?
 

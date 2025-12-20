@@ -2,46 +2,57 @@
 
 ## Goal (1 sentence)
 
-- Ship a verifiable-task RLFT setup on Azure AI Foundry: `rft_train.jsonl` + `rft_valid.jsonl` + a Python grader + (if access allows) an RFT job run you can debug from reward curves.
+- Launch a real RLFT job in Azure AI Foundry for a verifiable enterprise task (support ticket routing), and capture enough evidence to debug it from curves.
 
 ## Setup (Foundry)
 
 - Project / Hub:
 - Region:
-- Model chosen for RFT:
 - Training tier (Standard / Global / Developer preview):
-- Cost guardrails set (budget + alerts):
+- RLFT model selected (exact version string):
+- RLFT model selectable in this region/tier? (Y/N):
+- Cost guardrails set (budget + alerts): (Y/N)
 
-## Artifacts created (paths)
+## Artifacts created (repo paths)
 
-- `days/Day01/rft_train.jsonl`:
-- `days/Day01/rft_valid.jsonl`:
+- `days/Day01/data/rft_train.jsonl`:
+- `days/Day01/data/rft_valid.jsonl`:
+- `days/Day01/schema/response_format.json`:
 - `days/Day01/graders/python_grader.py`:
-- (Optional) `days/Day01/response_format.json` (JSON schema):
-- (Optional) `days/Day01/notes/` screenshots/exports:
+- `days/Day01/eval/local_smoke_test.py`:
+- `days/Day01/eval/` evidence exports (screenshots/CSV):
 
-## Dataset checks (what Foundry validated)
+## Dataset validator checklist (what Foundry enforced)
 
 - [ ] JSONL
 - [ ] UTF-8 with BOM
-- [ ] `messages` array
+- [ ] `messages` array exists
 - [ ] last message is `user`
 - [ ] validation set provided
-- [ ] extra fields used for grading (`item.*`)
+- [ ] extra label fields present for grading (`item.*`)
 
-## RFT job launch (record exactly)
+## Grader anti-cheat checks (>= 3, explicit)
+
+- [ ] fail-closed parsing (invalid JSON -> 0)
+- [ ] strict keys only (no extras)
+- [ ] allowed enums only (category/priority/route_to)
+- [ ] gate any “style” reward behind correctness (if used)
+- [ ] missing label fields -> 0 (don’t accidentally reward with missing targets)
+
+## RLFT job launch (record exactly)
 
 - Job name:
 - Job id:
 - Base model version:
+- `response_format` enabled? (Y/N)
+- Graders enabled:
+  - Python grader: (Y/N)
+  - Others (if any):
 - Hyperparams:
   - `eval_interval`:
   - `eval_samples`:
   - `compute_multiplier`:
   - `reasoning_effort`:
-- Graders used:
-  - Python grader: Y/N
-  - Any others:
 
 ## Metrics snapshot (copy from UI/export)
 
@@ -50,23 +61,32 @@
 - `train_reasoning_tokens_mean` trend:
 - `valid_reasoning_tokens_mean` trend:
 
-## First failure mode observed (pick one and write evidence)
+## First failure mode observed (pick one + evidence)
 
 - [ ] reward hacking (train ↑, valid flat/↓)
-- [ ] format drift / parsing brittleness
-- [ ] length/verbosity bias
-- [ ] instability (reward/metrics oscillation)
+- [ ] data/valid mismatch (valid is OOD)
+- [ ] schema drift (invalid JSON spike)
+- [ ] instability (oscillating reward / weird spikes)
 
 Evidence (what did you see?):
 
 ## Fix applied (must have at least one)
 
 - Change made (grader / schema / data / hyperparam):
-- Why (hypothesis):
+- Hypothesis:
 - Result (metric shift):
 
-## RLFT translation (2 bullets, no fluff)
+## Evidence captured (must-have)
 
-- What did the grader incentivize that you didn’t intend?
-- What did you change to make it harder to game?
+- [ ] job id + region + model version recorded
+- [ ] reward curves exported/screenshot
+- [ ] reasoning-token curves exported/screenshot
+- [ ] at least one auto-eval snapshot recorded
+- [ ] one exploit example + the exact anti-cheat fix recorded
+
+## Day 01 debrief (10–20 lines)
+
+- What RLFT improved (or failed to improve):
+- What the reward was actually incentivizing:
+- What you would change tomorrow:
 

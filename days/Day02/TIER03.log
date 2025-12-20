@@ -1,5 +1,30 @@
-## Day 02 – Tier 3 Log (Stretch)
+## Day 02 — Tier 3 Log (Stretch)
 
-- Notes:
-  - Use this file if you start prototyping a more realistic RLHF/RLFT pipeline config or minimal judge/reward model scaffolding for a specific domain (e.g. support or coding).
+## Goal (1 sentence)
+
+- Build an evaluation set and compare baseline vs DPO checkpoint using the same deterministic spec (or an agreed rubric), then write a tight report.
+
+## Eval design
+
+- Eval set source:
+- Metrics:
+  - exact-match / pass-rate (if using deterministic labels):
+  - format compliance:
+  - length:
+  - qualitative rubric notes:
+
+## Comparison summary
+
+| model | score | notable win | notable regression | cost estimate |
+| --- | --- | --- | --- | --- |
+| base |  |  |  |  |
+| dpo |  |  |  |  |
+
+## What you’d change next (5 bullets)
+
+1.
+2.
+3.
+4.
+5.
 

@@ -2,47 +2,36 @@
 
 ## Goal (1 sentence)
 
-- Bridge RLFT -> DPO: generate preference pairs using the same grader logic, run a DPO job, and produce a 3-way comparison (base vs RFT vs DPO) with cost + failure-mode notes.
+- Prove you can operate RLFT like a production system: checkpoint selection, pause/resume drill, and a minimal offline eval using the same grader logic.
 
-## DPO dataset generation
+## Ops drill
 
-- Sampling source (base model/version):
-- K samples per prompt:
-- Local scoring used (same as Python grader?): Y/N
-- Pair selection rule (best vs worst):
+- Events inspected? (Y/N) Notable event:
+- Pause/resume performed? (Y/N) What changed:
+- Checkpoints observed (count + timestamps):
+- Checkpoint deployed for testing? (Y/N) Which one:
 
-Artifacts:
+## Offline eval (minimum viable)
 
-- `days/Day01/dpo_train.jsonl`:
-- `days/Day01/dpo_valid.jsonl`:
+Goal: evaluate a checkpoint on held-out prompts with the **same deterministic grader**.
 
-## DPO job launch
+- Eval set path:
+- How you collected model outputs (Foundry eval export / deployment + script):
+- Metrics reported:
+  - schema pass-rate:
+  - label accuracy:
+  - avg output length:
 
-- Model:
-- Beta:
-- Job id:
+## “Break the grader” red-team (1 exploit + fix)
 
-## Eval harness (minimum viable)
+- Exploit you tried:
+- Why it fooled the reward:
+- Fix applied (anti-cheat / schema / gating):
+- Evidence the fix works:
 
-- Eval set size:
-- Metrics:
-  - pass-rate (verifiable):
-  - format compliance:
-  - length:
-- Qual examples captured (paths):
+## Shipping
 
-## 3-way comparison summary
-
-| Model | pass-rate | avg length | notable failure | cost estimate |
-| --- | --- | --- | --- | --- |
-| Base |  |  |  |  |
-| RFT |  |  |  |  |
-| DPO |  |  |  |  |
-
-## Blog draft (link + 5 bullets)
-
-- Draft path:
-- 5 bullets of non-obvious lessons:
+- What you would publish as a short internal note (5 bullets):
   1.
   2.
   3.
